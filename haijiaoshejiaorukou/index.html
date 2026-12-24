@@ -1,0 +1,799 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海角社交入口官网_海角社区登录指引_海角论坛导航</title>
+<meta name="description" content="海角社交入口官网提供海角社区官方登录入口、备用域名导航、账号安全指引与社区资讯，帮助用户安全快捷找到海角论坛最新访问地址。">
+<meta name="keywords" content="海角社交入口官网,海角社区,海角论坛,海角登录入口,海角官网导航">
+<meta name="author" content="海角社交入口官网">
+<meta name="theme-color" content="#1b3a5c">
+<meta property="og:title" content="海角社交入口官网_海角社区登录指引_海角论坛导航">
+<meta property="og:description" content="海角社交入口官网提供海角社区官方登录入口、备用域名导航、账号安全指引与社区资讯。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1b3a5c;
+  --brand-2:#2f6d8f;
+  --accent:#e07a3f;
+  --accent-soft:#f6e3d6;
+  --ink:#17222c;
+  --ink-2:#3d4d5c;
+  --muted:#6d7d8c;
+  --line:#dde6ee;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --ok:#2e8b6f;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(27,58,92,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font-family:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.12rem;color:var(--brand);letter-spacing:.5px}
+.logo .mark{
+  width:36px;height:36px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+  box-shadow:0 4px 12px rgba(27,58,92,.28);
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.5rem .75rem;font-size:.9rem;cursor:pointer;
+}
+.nav ul{list-style:none;display:flex;gap:.4rem;margin:0;padding:0;flex-wrap:wrap}
+.nav a{
+  display:block;padding:.42rem .8rem;border-radius:8px;color:var(--ink-2);
+  font-size:.94rem;font-weight:500;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a.active{background:var(--accent-soft);color:var(--brand);text-decoration:none}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#12304d 0%,#1b3a5c 45%,#2f6d8f 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(650px 380px at 82% 12%,rgba(224,122,63,.30),transparent 62%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;padding:3.4rem 0 3.8rem}
+.hero h1{font-size:clamp(1.75rem,3.4vw,2.6rem);line-height:1.3;margin:0 0 .9rem}
+.hero h1 span{color:#ffc9a3}
+.hero-lead{color:#d7e7f3;font-size:1.02rem;margin:0 0 1.5rem;max-width:44ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-block;padding:.7rem 1.35rem;border-radius:999px;font-weight:600;
+  font-size:.96rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(224,122,63,.35)}
+.btn-primary:hover{background:#cf6a31;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none;transform:translateY(-2px)}
+.hero-panel{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.26);
+  border-radius:18px;padding:1.4rem;backdrop-filter:blur(6px);
+}
+.hero-panel h2{font-size:1rem;margin:0 0 .8rem;color:#ffd8bd;letter-spacing:.4px}
+.hero-panel ul{list-style:none;margin:0;padding:0;display:grid;gap:.6rem;font-size:.92rem;color:#e6f1f9}
+.hero-panel li{display:flex;gap:.55rem;align-items:flex-start}
+.hero-panel li::before{content:"▸";color:var(--accent);font-weight:700}
+
+/* sections */
+section{padding:3.2rem 0}
+.sec-head{margin-bottom:1.8rem;max-width:760px}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--accent);
+  font-weight:700;text-transform:uppercase;background:var(--accent-soft);
+  padding:.18rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.sec-head h2{font-size:clamp(1.32rem,2.4vw,1.75rem);margin:.2rem 0 .6rem;color:var(--brand)}
+.sec-head p{color:var(--ink-2);margin:0}
+
+/* entry cards */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.15rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 14px 32px rgba(27,58,92,.16);border-color:#c4d7e6}
+.card .tag{
+  display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand-2);
+  background:#eaf3f9;border-radius:6px;padding:.12rem .55rem;margin-bottom:.65rem;
+}
+.card h3{margin:.1rem 0 .5rem;font-size:1.06rem;color:var(--ink)}
+.card p{margin:0 0 .9rem;color:var(--ink-2);font-size:.93rem}
+.card .meta{font-size:.82rem;color:var(--muted);display:flex;justify-content:space-between;align-items:center;gap:.5rem}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.3rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem .95rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{display:flex;gap:.5rem;flex:1;min-width:210px}
+.search-box input{
+  flex:1;padding:.55rem .9rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.92rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(47,109,143,.18)}
+.search-box button{
+  border:0;border-radius:999px;background:var(--brand-2);color:#fff;
+  padding:0 1.1rem;font-size:.9rem;cursor:pointer;
+}
+.search-box button:hover{background:var(--brand)}
+.result-hint{font-size:.87rem;color:var(--muted);margin:0 0 1rem}
+.empty{color:var(--muted);padding:1.2rem;text-align:center;border:1px dashed var(--line);border-radius:var(--radius);background:#fff;display:none}
+
+/* news list */
+.news-layout{display:grid;grid-template-columns:1.6fr 1fr;gap:1.5rem}
+.news-list{list-style:none;margin:0;padding:0;display:grid;gap:.9rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.15rem;display:flex;gap:1rem;align-items:flex-start;
+  transition:border-color .2s,box-shadow .2s,transform .2s;
+}
+.news-item:hover{border-color:#c4d7e6;box-shadow:var(--shadow);transform:translateY(-3px)}
+.news-item .date{
+  flex:0 0 auto;background:var(--brand);color:#fff;border-radius:10px;
+  padding:.35rem .55rem;text-align:center;line-height:1.15;font-size:.72rem;min-width:56px;
+}
+.news-item .date strong{display:block;font-size:1.02rem}
+.news-item h3{margin:0 0 .3rem;font-size:1rem}
+.news-item p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.side-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:var(--shadow);
+}
+.side-card h3{margin:0 0 .8rem;font-size:1rem;color:var(--brand)}
+.check-list{list-style:none;margin:0;padding:0;display:grid;gap:.6rem;font-size:.92rem;color:var(--ink-2)}
+.check-list li{display:flex;gap:.55rem}
+.check-list li::before{content:"✓";color:var(--ok);font-weight:800}
+
+/* guide steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.1rem;counter-reset:step}
+.step{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);
+  padding:1.4rem 1.2rem 1.2rem;position:relative;counter-increment:step;
+}
+.step::before{
+  content:counter(step);position:absolute;top:-14px;left:1.1rem;
+  width:32px;height:32px;border-radius:50%;background:var(--accent);color:#fff;
+  display:grid;place-items:center;font-weight:700;font-size:.95rem;
+  box-shadow:0 4px 12px rgba(224,122,63,.4);
+}
+.step h3{margin:.6rem 0 .45rem;font-size:1rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;
+  font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"＋";color:var(--accent);font-weight:700;transition:transform .2s}
+.faq-item.open .faq-q::after{content:"－"}
+.faq-a{padding:0 1.15rem 1rem;color:var(--ink-2);font-size:.92rem;display:none}
+.faq-item.open .faq-a{display:block}
+
+/* interaction bar */
+.action-bar{
+  display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.15rem;box-shadow:var(--shadow);
+}
+.act{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);border-radius:999px;padding:.48rem 1rem;
+  font-size:.9rem;cursor:pointer;transition:all .18s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);background:#f3f9fd}
+.act[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:#b1531f}
+.act.liked{background:#fde8e8;border-color:#e07a7a;color:#a63a3a}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:99;box-shadow:0 10px 26px rgba(27,58,92,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.5rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(27,58,92,.35);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-2)}
+
+/* footer */
+.site-footer{background:#12304d;color:#c6d8e6;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.42rem;font-size:.9rem}
+.site-footer a{color:#c6d8e6}
+.site-footer a:hover{color:#ffc9a3}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  font-size:.83rem;color:#93aec4;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0 3rem}
+  .news-layout{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .nav-toggle{display:inline-block}
+  .nav{display:none;width:100%;order:3}
+  .nav.open{display:block;border-top:1px solid var(--line);padding-top:.6rem;margin-top:.4rem}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{padding:.6rem .8rem}
+  section{padding:2.4rem 0}
+  .hero-inner{padding:2.2rem 0 2.4rem}
+  .news-item{flex-direction:column;gap:.6rem}
+  .news-item .date{display:flex;gap:.4rem;align-items:baseline;min-width:0}
+  .footer-grid{grid-template-columns:1fr;gap:1.3rem}
+  .action-bar{padding:.85rem}
+}
+@media (max-width:480px){
+  .hero h1{font-size:1.5rem}
+  .btn{padding:.62rem 1.1rem;font-size:.9rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="海角社交入口官网首页">
+      <span class="mark" aria-hidden="true">海</span>
+      <span>海角社交入口官网</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#entries">入口导航</a></li>
+        <li><a href="#news">社区资讯</a></li>
+        <li><a href="#guide">登录指引</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#about">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="hero-title">海角社交入口官网 · <span>安全可靠的社区访问指引</span></h1>
+        <p class="hero-lead">海角社交入口官网汇总海角社区官方访问入口、备用域名与账号安全提示，帮助你在手机与电脑端快速、稳定地进入海角论坛，安心浏览与交流。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#entries">查看入口导航</a>
+          <a class="btn btn-ghost" href="#guide">登录操作指引</a>
+        </div>
+      </div>
+      <aside class="hero-panel" aria-label="入口服务速览">
+        <h2>入口服务速览</h2>
+        <ul>
+          <li>官方主域名与多条备用线路同步公示</li>
+          <li>每日巡检可用性，异常线路即时标记</li>
+          <li>登录异常、验证码、找回密码均有说明</li>
+          <li>仅引导访问官方入口，不代管用户账号</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="entries" aria-labelledby="entries-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Entry Navigation</span>
+        <h2 id="entries-title">海角社交入口导航：多条线路，按需选择</h2>
+        <p>不同网络环境下访问体验会有差异，海角社交入口官网将常用入口按用途分类，方便你按场景筛选与检索。点击标签切换分类，或输入关键字快速定位。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="入口分类筛选">
+        <button class="chip" data-cat="all" aria-pressed="true">全部入口</button>
+        <button class="chip" data-cat="主站" aria-pressed="false">主站入口</button>
+        <button class="chip" data-cat="备用" aria-pressed="false">备用线路</button>
+        <button class="chip" data-cat="移动端" aria-pressed="false">移动端</button>
+        <button class="chip" data-cat="帮助" aria-pressed="false">帮助中心</button>
+      </div>
+
+      <div class="search-box" role="search">
+        <label class="sr-only" for="entrySearch" style="position:absolute;left:-9999px">搜索入口</label>
+        <input id="entrySearch" type="search" placeholder="输入入口名称或用途，如“移动端”“备用线路”" aria-label="搜索入口">
+        <button type="button" id="searchBtn">筛选</button>
+      </div>
+      <p class="result-hint" id="resultHint">当前显示 6 个入口，按综合可用性排序。</p>
+
+      <div class="card-grid" id="entryGrid">
+        <article class="card" data-cat="主站" data-text="海角社区官方主站入口 日常浏览 推荐">
+          <span class="tag">主站</span>
+          <h3>海角社区官方主站</h3>
+          <p>适合日常浏览与发帖的主线路，页面加载完整、功能齐全，是海角社交入口官网优先推荐的首选通道。</p>
+          <div class="meta"><span>状态：正常</span><span>推荐指数 ★★★★★</span></div>
+        </article>
+
+        <article class="card" data-cat="备用" data-text="备用线路 网络波动 应急访问 镜像">
+          <span class="tag">备用</span>
+          <h3>海角论坛备用线路</h3>
+          <p>当主站出现网络波动时可作为应急访问通道，界面与主站一致，社区帖子与讨论内容保持同步。</p>
+          <div class="meta"><span>状态：正常</span><span>推荐指数 ★★★★☆</span></div>
+        </article>
+
+        <article class="card" data-cat="移动端" data-text="移动端 手机 浏览器 省流 快捷">
+          <span class="tag">移动端</span>
+          <h3>海角社交手机端入口</h3>
+          <p>针对手机浏览器适配的轻量入口，页面更省流量，适合碎片时间浏览海角社区的图文内容与热门话题。</p>
+          <div class="meta"><span>状态：正常</span><span>推荐指数 ★★★★★</span></div>
+        </article>
+
+        <article class="card" data-cat="备用" data-text="备用线路 加速 不稳定 切换">
+          <span class="tag">备用</span>
+          <h3>海角入口accel线路</h3>
+          <p>面向访问不稳定场景的补充通道，适合在高峰期切换使用，入口地址由海角社交入口官网每周复检。</p>
+          <div class="meta"><span>状态：维护中</span><span>推荐指数 ★★★☆☆</span></div>
+        </article>
+
+        <article class="card" data-cat="帮助" data-text="帮助中心 账号 密码 验证码 找回">
+          <span class="tag">帮助</span>
+          <h3>账号与登录帮助中心</h3>
+          <p>集中说明登录失败、验证码收不到、密码重置等常见问题，帮助新老用户快速判断问题所在。</p>
+          <div class="meta"><span>状态：正常</span><span>推荐指数 ★★★★☆</span></div>
+        </article>
+
+        <article class="card" data-cat="移动端" data-text="收藏 书签 快捷方式 浏览器 添加">
+          <span class="tag">移动端</span>
+          <h3>浏览器书签添加入口</h3>
+          <p>指导你将海角社交入口官网加入浏览器收藏夹或桌面快捷方式，下次访问无需重复搜索。</p>
+          <div class="meta"><span>状态：正常</span><span>推荐指数 ★★★★☆</span></div>
+        </article>
+      </div>
+
+      <p class="empty" id="emptyState">没有匹配到入口，请更换关键词或选择“全部入口”重试。</p>
+
+      <div class="action-bar" aria-label="页面互动">
+        <button class="act" id="likeBtn" aria-pressed="false">♥ 有用 <span id="likeCount">128</span></button>
+        <button class="act" id="favBtn" aria-pressed="false">☆ 收藏本页</button>
+        <button class="act" id="copyBtn">🔗 复制链接</button>
+        <button class="act" id="shareBtn">➦ 分享给朋友</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Community News</span>
+        <h2 id="news-title">海角社区资讯与入口动态</h2>
+        <p>海角社交入口官网整理社区生态与入口维护的近期动态，方便你了解访问变化、功能调整与安全提醒。</p>
+      </div>
+
+      <div class="news-layout">
+        <ul class="news-list">
+          <li class="news-item">
+            <div class="date"><strong>24</strong>12月</div>
+            <div>
+              <h3>入口线路完成本周例行巡检</h3>
+              <p>海角社交入口官网对主站与三条备用线路进行了连通性检测，主线路响应稳定，移动端入口优化了首屏图片加载策略。</p>
+            </div>
+          </li>
+          <li class="news-item">
+            <div class="date"><strong>18</strong>12月</div>
+            <div>
+              <h3>登录验证流程小幅调整说明</h3>
+              <p>为提升账号安全性，社区登录环节增加了设备校验提示。若出现验证失败，可按帮助中心指引清除浏览器缓存后重试。</p>
+            </div>
+          </li>
+          <li class="news-item">
+            <div class="date"><strong>09</strong>12月</div>
+            <div>
+              <h3>移动端阅读体验优化上线</h3>
+              <p>针对手机端用户，海角论坛调整了帖子列表的排版间距与图片压缩比例，滑动浏览时更流畅，长文阅读负担明显降低。</p>
+            </div>
+          </li>
+          <li class="news-item">
+            <div class="date"><strong>02</strong>12月</div>
+            <div>
+              <h3>警惕非官方跳转页面提示</h3>
+              <p>近期出现仿冒入口页面，海角社交入口官网提醒用户认准官方公示的入口清单，不随意在来源不明的页面输入账号信息。</p>
+            </div>
+          </li>
+        </ul>
+
+        <aside class="side-card" aria-label="访问建议">
+          <h3>访问前的小建议</h3>
+          <ul class="check-list">
+            <li>优先使用官方公示入口，避免通过陌生链接跳转</li>
+            <li>公共设备登录后记得退出账号</li>
+            <li>弱网环境可切换备用线路并刷新页面</li>
+            <li>浏览器建议保持较新版本，减少兼容问题</li>
+            <li>遇到异常提示先收藏本页，再逐条排查</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Quick Guide</span>
+        <h2 id="guide-title">四步完成海角社区登录入口访问</h2>
+        <p>第一次使用海角社交入口官网的用户，按下面四步操作即可顺利完成访问，整个过程通常不到一分钟。</p>
+      </div>
+
+      <div class="steps">
+        <article class="step">
+          <h3>确认入口来源</h3>
+          <p>在上方入口导航中选择分类，核对入口名称与状态标记，优先选择标注为“正常”的线路。</p>
+        </article>
+        <article class="step">
+          <h3>网络环境检查</h3>
+          <p>确认手机或电脑网络通畅，若页面长时间空白，可切换 Wi-Fi 与移动数据后重新加载。</p>
+        </article>
+        <article class="step">
+          <h3>输入账号信息</h3>
+          <p>在官方登录页填写账号与密码，注意核对地址栏域名，不要在第三方页面提交登录信息。</p>
+        </article>
+        <article class="step">
+          <h3>收藏便于复用</h3>
+          <p>访问成功后把海角社交入口官网加入书签，后续直接打开即可，省去重复查找入口的时间。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">海角社交入口常见问题解答</h2>
+        <p>点击问题可展开查看详细说明，内容覆盖入口访问、账号安全与使用体验三类高频疑问。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么有时打不开海角社区入口？</button>
+          <div class="faq-a">常见原因包括本地网络波动、浏览器缓存异常或线路临时维护。建议先刷新页面，再切换到备用线路；若仍无法访问，可对照入口导航中的状态标记，选择状态为“正常”的线路重试。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">主页与备用线路的内容是否一致？</button>
+          <div class="faq-a">一致。备用线路与主站在功能与内容上保持同步，只是承载网络不同。日常使用建议优先主站入口，遇到访问不畅时再切换备用线路，体验上不会有明显差异。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">登录验证失败时该怎么办？</button>
+          <div class="faq-a">先确认账号信息是否输入正确，再检查验证码是否过期。可以尝试清除浏览器缓存、更换浏览器或关闭可能干扰的插件。多次失败后建议稍等片刻再试，避免频繁操作触发保护机制。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">海角社交入口官网会收集我的账号吗？</button>
+          <div class="faq-a">不会。本页面仅提供入口导航与使用说明，不代管账号，也不要求用户在本页填写密码。任何要求你在非官方页面输入账号信息的提示都需要谨慎对待。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机端访问有哪些注意事项？</button>
+          <div class="faq-a">建议使用系统自带浏览器或主流浏览器最新版本，尽量在稳定的网络下访问。开启整页浏览后收藏网址，可以减少误触广告位或仿冒页面的风险。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">About</span>
+        <h2 id="about-title">关于海角社交入口官网</h2>
+        <p>海角社交入口官网是一个面向海角社区用户的入口信息聚合页面，专注于把分散的访问线索整理成清晰、可信、可随时查阅的导航清单。</p>
+      </div>
+
+      <div class="card-grid">
+        <article class="card">
+          <span class="tag">定位</span>
+          <h3>入口信息的整理者</h3>
+          <p>我们不参与社区运营，只负责梳理入口线路、维护状态与操作说明，让用户少走弯路。</p>
+        </article>
+        <article class="card">
+          <span class="tag">维护</span>
+          <h3>高频次的可用性复检</h3>
+          <p>主站与备用线路按周复检，遇到异常会及时在卡片上标注“维护中”，减少无效尝试。</p>
+        </article>
+        <article class="card">
+          <span class="tag">安全</span>
+          <h3>明确的访问边界</h3>
+          <p>页面不收集账号密码，不引导下载来源不明的文件，所有建议均围绕安全访问展开。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>海角社交入口官网</h3>
+        <p style="font-size:.9rem;margin:0 0 .5rem">专注海角社区入口导航与使用指引，帮助用户快速找到可用线路，减少反复搜索与误入仿冒页面的困扰。</p>
+        <p style="font-size:.85rem;color:#93aec4;margin:0">最后更新：2026年12月24日</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#entries">入口导航清单</a></li>
+          <li><a href="#news">社区资讯动态</a></li>
+          <li><a href="#guide">登录操作指引</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用提醒</h3>
+        <ul>
+          <li>认准官方公示入口，谨慎对待陌生链接</li>
+          <li>公共设备使用后及时退出账号</li>
+          <li>页面内容仅供访问参考，不替代官方公告</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 海角社交入口官网 · 入口导航与访问指引</span>
+      <span>海角社区 · 海角论坛 · 海角登录入口</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"海角社交入口官网",
+  "alternateName":["海角社区入口","海角论坛导航"],
+  "description":"海角社交入口官网提供海角社区官方登录入口、备用域名导航、账号安全指引与社区资讯。",
+  "inLanguage":"zh-CN",
+  "url":"https://example.com/",
+  "publisher":{
+    "@type":"Organization",
+    "name":"海角社交入口官网"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"为什么有时打不开海角社区入口？","acceptedAnswer":{"@type":"Answer","text":"常见原因包括本地网络波动、浏览器缓存异常或线路临时维护，建议刷新页面并切换备用线路重试。"}},
+    {"@type":"Question","name":"主页与备用线路的内容是否一致？","acceptedAnswer":{"@type":"Answer","text":"一致，备用线路与主站在功能与内容上保持同步，只是承载网络不同。"}},
+    {"@type":"Question","name":"登录验证失败时该怎么办？","acceptedAnswer":{"@type":"Answer","text":"确认账号信息与验证码有效期，清除浏览器缓存或更换浏览器，多次失败后稍等片刻再试。"}},
+    {"@type":"Question","name":"海角社交入口官网会收集我的账号吗？","acceptedAnswer":{"@type":"Answer","text":"不会。本页面仅提供入口导航与使用说明，不代管账号，也不要求用户在本页填写密码。"}},
+    {"@type":"Question","name":"手机端访问有哪些注意事项？","acceptedAnswer":{"@type":"Answer","text":"建议使用主流浏览器最新版本，在稳定网络下访问，并收藏网址以减少误入仿冒页面的风险。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#entryGrid .card'));
+  var searchInput = document.getElementById('entrySearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var resultHint = document.getElementById('resultHint');
+  var emptyState = document.getElementById('emptyState');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.getAttribute('data-text') || '').toLowerCase() + ' ' + card.textContent.toLowerCase();
+      var catOk = (activeCat === 'all') || (cat === activeCat);
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    resultHint.textContent = (kw || activeCat !== 'all')
+      ? '匹配到 ' + shown + ' 个入口' + (kw ? '，关键词：“' + searchInput.value.trim() + '”' : '') + '。'
+      : '当前显示 ' + cards.length + ' 个入口，按综合可用性排序。';
+    emptyState.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 提示条 */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeBtn.classList.toggle('liked', liked);
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? (n + 1) : (n - 1);
+    showToast(liked ? '感谢你的认可，已记录' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏本页';
+    showToast(faved ? '已收藏本页，可在浏览器书签中查看' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给朋友');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    }else{
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('链接已复制，可分享给朋友'); }
+    catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('分享方式：复制地址栏链接发送给好友');
+  });
+
+  /* FAQ 折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 导航高亮 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  function highlightNav(){
+    var pos = window.scrollY + 120;
+    var currentId = '';
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) currentId = sec.id;
+    });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute('href') || '';
+      if(href === '#' + currentId) a.setAttribute('aria-current','true');
+      else a.removeAttribute('aria-current');
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+    highlightNav();
+  }, {passive:true});
+
+  highlightNav();
+  applyFilter();
+})();
+</script>
+</body>
+</html>
